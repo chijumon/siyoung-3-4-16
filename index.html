@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Siyoung's Hobby Website</title>
+
+<!-- Google Fonts: Poppins -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', 'Segoe UI', Arial, sans-serif;
+    background: black;
+    color: #ffffff;
+    text-align: center;
+}
+
+/* Canvas for snow */
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Neon animation */
+@keyframes neonColor {
+    0%   { color: #00fff7; }
+    25%  { color: #ff00ff; }
+    50%  { color: #00ff00; }
+    75%  { color: #ffff00; }
+    100% { color: #00fff7; }
+}
+
+/* Header */
+h1 {
+    margin-top: 100px; /* 네비게이션 아래로 내려오기 */
+    font-size: 2.8em;
+    font-weight: 600;
+    animation: neonColor 6s infinite linear;
+    text-shadow: 0 0 15px currentColor, 0 0 30px currentColor;
+}
+
+/* Intro text */
+.intro {
+    max-width: 850px;
+    margin: 30px auto 50px;
+    line-height: 1.8;
+    font-weight: 400;
+    animation: neonColor 10s infinite linear;
+}
+
+.intro p {
+    margin: 15px 0;
+}
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 60px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 260px;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.7);
+    border: 2px solid currentColor;
+    border-radius: 15px;
+    box-shadow: 0 0 20px currentColor;
+    animation: neonColor 8s infinite linear;
+    transition: 0.3s;
+    margin-bottom: 30px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 35px currentColor;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    margin: 10px 0;
+    font-weight: 600;
+}
+
+/* Navigation bar */
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 15px 0;
+    z-index: 10;
+    backdrop-filter: blur(5px);
+}
+
+.navbar a {
+    color: #00fff7;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 1.1em;
+    padding: 5px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #ff00ff;
+    text-shadow: 0 0 10px currentColor, 0 0 20px currentColor;
+    background: rgba(255,255,255,0.05);
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .cards {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 2em;
+    }
+    .intro {
+        margin: 20px 15px 40px;
+        font-size: 0.95em;
+    }
+    .card {
+        width: 90%;
+        padding: 15px;
+    }
+    .card img {
+        height: 160px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="snow"></canvas>
+
+<!-- Navigation Bar -->
+<nav class="navbar">
+    <a href="guitar.html"> Guitar</a>
+    <a href="game.html"> Game</a>
+    <a href="football.html"> Football</a>
+</nav>
+
+<h1>Welcome to Siyoung's Hobby World</h1>
+
+<section class="intro">
+    <p>
+        Hello! My name is Siyoung, and I enjoy spending my free time in fun and creative ways.
+        I like trying different hobbies because they help me relax and feel more positive.
+        My hobbies play an important role in balancing my school life and personal time.
+    </p>
+
+    <p>
+        Gaming helps me focus and relax when I feel bored or stressed.
+        It allows me to think carefully, solve problems, and challenge myself.
+        Playing games after studying helps me refresh my mind and enjoy my free time.
+    </p>
+
+    <p>
+        Playing the guitar allows me to express my feelings through music.
+        I enjoy practicing songs and improving my skills step by step.
+        Music makes me feel calm and gives me confidence when I play.
+    </p>
+
+    <p>
+        Football keeps me active and teaches me teamwork and discipline.
+        I enjoy running on the field and communicating with my teammates.
+        This hobby helps me stay healthy while learning cooperation and responsibility.
+    </p>
+</section>
+
+<section class="cards">
+    <div class="card">
+        <img src="gaming-keyboard-mouse-controller-headphones.webp" alt="Game">
+        <h2>🎮 Game</h2>
+        <p>A hobby that improves focus and problem-solving skills.</p>
+    </div>
+
+    <div class="card">
+        <img src="images.jfif" alt="Guitar">
+        <h2>🎸 Guitar</h2>
+        <p>Music that helps me express emotions creatively.</p>
+    </div>
+
+    <div class="card">
+        <img src="images (1).jfif" alt="Football">
+        <h2>⚽ Football</h2>
+        <p>An energetic hobby that builds teamwork and health.</p>
+    </div>
+</section>
+
+<script>
+/* Snow Effect */
+const canvas = document.getElementById("snow");
+const ctx = canvas.getContext("2d");
+
+function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = document.body.scrollHeight;
+}
+resizeCanvas();
+
+let w = canvas.width;
+let h = canvas.height;
+
+let snowflakes = [];
+for (let i = 0; i < 250; i++) {
+    snowflakes.push({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        r: Math.random() * 3 + 1,
+        d: Math.random() + 1
+    });
+}
+
+let angle = 0;
+
+function drawSnow() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    ctx.fillStyle = "white";
+    ctx.beginPath();
+
+    for (let i = 0; i < snowflakes.length; i++) {
+        let f = snowflakes[i];
+        ctx.moveTo(f.x, f.y);
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI*2, true);
+    }
+
+    ctx.fill();
+    moveSnow();
+}
+
+function moveSnow() {
+    angle += 0.01;
+    for (let i = 0; i < snowflakes.length; i++) {
+        let f = snowflakes[i];
+        f.y += Math.pow(f.d, 2) + 1;
+        f.x += Math.sin(angle) * 2;
+
+        if (f.y > canvas.height) {
+            snowflakes[i] = {
+                x: Math.random() * canvas.width,
+                y: 0,
+                r: f.r,
+                d: f.d
+            };
+        }
+    }
+}
+
+setInterval(drawSnow, 25);
+
+window.addEventListener("resize", resizeCanvas);
+</script>
+
+</body>
+</html>

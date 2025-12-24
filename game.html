@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Games</title>
+<style>
+
+/* ===== GLOBAL ===== */
+
+body {
+
+  margin: 0;
+
+  font-family: "Poppins", sans-serif;
+
+  background: radial-gradient(circle at top, #111 0%, #000 75%);
+
+  color: #eee;
+
+  overflow-x: hidden;
+
+}
+
+/* ===== NAV ===== */
+
+.navbar {
+
+  position: fixed;
+
+  top: 0;
+
+  width: 100%;
+
+  background: rgba(0,0,0,0.85);
+
+  padding: 16px 0;
+
+  text-align: center;
+
+  z-index: 100;
+
+  backdrop-filter: blur(6px);
+
+}
+
+.navbar a {
+
+  color: #ddd;
+
+  margin: 0 25px;
+
+  text-decoration: none;
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  transition: 0.3s;
+
+}
+
+.navbar a:hover {
+
+  color: #87CEFA;
+
+  text-shadow: 0 0 8px #87CEFA;
+
+}
+
+/* ===== LAYOUT ===== */
+
+.container {
+
+  padding: 120px 5% 60px;
+
+  max-width: 1200px;
+
+  margin: auto;
+
+}
+
+.section {
+
+  margin-bottom: 90px;
+
+}
+
+/* ===== NEON TEXT ===== */
+
+h1, h2, h3 {
+
+  animation: neonShift 10s infinite linear;
+
+}
+
+@keyframes neonShift {
+
+  0% { color: #87CEFA; }
+
+  25% { color: #9d7bff; }
+
+  50% { color: #6ef3a5; }
+
+  75% { color: #5fdcff; }
+
+  100% { color: #87CEFA; }
+
+}
+
+h1 { font-size: 48px; }
+
+h2 { font-size: 34px; }
+
+h3 { margin-top: 10px; }
+
+p {
+
+  font-size: 18px;
+
+  line-height: 1.8;
+
+  color: #ddd;
+
+}
+
+/* ===== CARD GRID ===== */
+
+.card-grid {
+
+  display: flex;
+
+  gap: 35px;
+
+  flex-wrap: wrap;
+
+}
+
+.card {
+
+  flex: 1 1 320px;
+
+  border-radius: 20px;
+
+  padding: 26px;
+
+  transition: 0.4s;
+
+  background: rgba(255,255,255,0.05);
+
+}
+
+/* VALORANT BLUE */
+
+.valorant {
+
+  box-shadow: 0 0 30px rgba(135,206,250,0.35);
+
+}
+
+.valorant:hover {
+
+  box-shadow: 0 0 45px rgba(135,206,250,0.7);
+
+  transform: translateY(-12px);
+
+}
+
+/* BRAWL GREEN */
+
+.brawl {
+
+  box-shadow: 0 0 30px rgba(110,255,170,0.35);
+
+}
+
+.brawl:hover {
+
+  box-shadow: 0 0 45px rgba(110,255,170,0.7);
+
+  transform: translateY(-12px);
+
+}
+
+/* IMAGE SIZE UNIFY */
+
+.card img {
+
+  width: 100%;
+
+  height: 340px;
+
+  object-fit: cover;
+
+  border-radius: 16px;
+
+  margin-bottom: 18px;
+
+}
+
+/* ===== TABLE ===== */
+
+table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+  margin-top: 25px;
+
+}
+
+th, td {
+
+  padding: 16px;
+
+  border-bottom: 1px solid #333;
+
+}
+
+th {
+
+  color: #87CEFA;
+
+}
+
+/* ===== METEOR TRAIL ===== */
+
+.star {
+
+  position: fixed;
+
+  width: 16px;
+
+  height: 16px;
+
+  background: radial-gradient(circle, #6ecbff 0%, rgba(110,203,255,0.6) 40%, transparent 70%);
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  filter: blur(1px);
+
+  box-shadow:
+
+    0 0 15px rgba(110,203,255,1),
+
+    0 0 30px rgba(110,203,255,0.7),
+
+    0 0 50px rgba(110,203,255,0.4);
+
+  animation: fadeOut 1s linear forwards;
+
+}
+
+@keyframes fadeOut {
+
+  to {
+
+    opacity: 0;
+
+    transform: scale(0.2) translate(-25px, -25px);
+
+  }
+
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+  h1 { font-size: 36px; }
+
+  h2 { font-size: 26px; }
+
+}
+</style>
+</head>
+<body>
+<!-- NAV -->
+<div class="navbar">
+<a href="index.html">Home</a>
+<a href="guitar.html">Guitar</a>
+<a href="football.html">Football</a>
+</div>
+<div class="container">
+<!-- INTRO -->
+<div class="section">
+<h1>🎮 My Gaming Hobby</h1>
+<p>
+
+Gaming has been one of my favorite hobbies for many years. It helps me relax, have fun,
+
+and connect with friends and family. Among many games, I mainly focus on
+<strong>Valorant</strong> and <strong>Brawl Stars</strong>, because both games require
+
+skill, strategy, and teamwork in very different ways.
+</p>
+</div>
+<!-- VALORANT -->
+<div class="section">
+<h2>🔫 Valorant</h2>
+<p>
+
+Valorant is a tactical FPS game that focuses heavily on teamwork, communication, and
+
+precise gameplay. I started playing about <strong>one year ago</strong> after a friend
+
+recommended it to me. Since then, it has become one of my most played games.
+</p>
+<div class="card-grid">
+<div class="card valorant">
+<img src="jet.jfif" alt="Jett">
+<h3>Jett</h3>
+<p>
+
+Jett is my favorite agent because of her speed and aggressive playstyle.
+
+She allows quick decisions and flashy plays that feel very rewarding.
+</p>
+</div>
+<div class="card valorant">
+<img src="omen.jfif" alt="Omen">
+<h3>Omen</h3>
+<p>
+
+Omen is the opposite of Jett. He is dark, strategic, and perfect for controlling the map.
+
+I enjoy switching between fast and smart playstyles.
+</p>
+</div>
+<div class="card valorant">
+<img src="kuro.jfif" alt="Kuronami">
+<h3>Kuronami Skin Set</h3>
+<p>
+
+My favorite Valorant skin set is the Kuronami collection.
+
+Its dark aesthetic and glowing effects perfectly match the game’s atmosphere.
+</p>
+</div>
+</div>
+</div>
+<!-- BRAWL STARS -->
+<div class="section">
+<h2>⭐ Brawl Stars</h2>
+<p>
+
+I have been playing Brawl Stars since <strong>2019</strong>, right after the beta ended.
+
+I even pre-registered after seeing the advertisement. When I was younger,
+
+I especially enjoyed playing this game together with my younger brothers.
+</p>
+<div class="card-grid">
+<div class="card brawl">
+<img src="mortis.jpg" alt="Mortis">
+<h3>Mortis</h3>
+<p>
+
+Mortis is my favorite brawler because of his mobility and high skill ceiling.
+
+Playing him feels challenging but very satisfying.
+</p>
+</div>
+<div class="card brawl">
+<img src="ball.jfif" alt="Brawl Ball">
+<h3>Brawl Ball</h3>
+<p>
+
+My favorite mode is Brawl Ball because it is fast-paced and requires teamwork,
+
+positioning, and quick decision-making.
+</p>
+</div>
+</div>
+</div>
+<!-- TABLE -->
+<div class="section">
+<h2>📊 Game Overview</h2>
+<table>
+<tr>
+<th>Game</th>
+<th>Started</th>
+<th>Favorites</th>
+</tr>
+<tr>
+<td>Valorant</td>
+<td>About 1 year ago</td>
+<td>Jett, Omen, Kuronami</td>
+</tr>
+<tr>
+<td>Brawl Stars</td>
+<td>2019</td>
+<td>Mortis, Brawl Ball</td>
+</tr>
+</table>
+</div>
+</div>
+<!-- METEOR SCRIPT -->
+<script>
+
+document.addEventListener("mousemove", e => {
+
+  for (let i = 0; i < 3; i++) {
+
+    const star = document.createElement("div");
+
+    star.className = "star";
+
+    star.style.left = e.clientX + (Math.random()*14-7) + "px";
+
+    star.style.top = e.clientY + (Math.random()*14-7) + "px";
+
+    document.body.appendChild(star);
+
+    setTimeout(() => star.remove(), 1000);
+
+  }
+
+});
+</script>
+</body>
+</html>
+ 

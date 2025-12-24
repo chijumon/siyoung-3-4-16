@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Football</title>
+<style>
+
+/* ===== GLOBAL ===== */
+
+body {
+
+  margin: 0;
+
+  font-family: "Poppins", sans-serif;
+
+  background: radial-gradient(circle at top, #180000 0%, #000 70%);
+
+  color: #eee;
+
+  overflow-x: hidden;
+
+}
+
+/* ===== NAV ===== */
+
+.navbar {
+
+  position: fixed;
+
+  top: 0;
+
+  width: 100%;
+
+  background: rgba(0,0,0,0.85);
+
+  padding: 16px 0;
+
+  text-align: center;
+
+  z-index: 100;
+
+  backdrop-filter: blur(6px);
+
+}
+
+.navbar a {
+
+  color: #ddd;
+
+  margin: 0 25px;
+
+  text-decoration: none;
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  transition: 0.3s;
+
+}
+
+.navbar a:hover {
+
+  color: #ff4d4d;
+
+  text-shadow: 0 0 10px #ff4d4d;
+
+}
+
+/* ===== LAYOUT ===== */
+
+.container {
+
+  padding: 120px 5% 60px;
+
+  max-width: 1200px;
+
+  margin: auto;
+
+}
+
+.section {
+
+  margin-bottom: 90px;
+
+}
+
+h1 {
+
+  font-size: 48px;
+
+  margin-bottom: 10px;
+
+  color: #ff5a5a;
+
+  text-shadow: 0 0 12px rgba(255,90,90,0.6);
+
+}
+
+h2 {
+
+  font-size: 34px;
+
+  margin-bottom: 20px;
+
+  color: #ff8080;
+
+}
+
+p {
+
+  font-size: 18px;
+
+  line-height: 1.8;
+
+  color: #ddd;
+
+}
+
+/* ===== CARDS ===== */
+
+.card-grid {
+
+  display: flex;
+
+  gap: 30px;
+
+  flex-wrap: wrap;
+
+}
+
+.card {
+
+  flex: 1 1 280px;
+
+  background: rgba(255,255,255,0.05);
+
+  border-radius: 18px;
+
+  padding: 25px;
+
+  transition: 0.4s;
+
+  box-shadow: 0 0 20px rgba(0,0,0,0.6);
+
+}
+
+.card:hover {
+
+  transform: translateY(-10px);
+
+  box-shadow: 0 0 30px rgba(255,90,90,0.6);
+
+}
+
+/* 기본 이미지 통일 */
+
+.card img {
+
+  width: 100%;
+
+  height: 300px;
+
+  object-fit: cover;
+
+  border-radius: 14px;
+
+  margin-bottom: 15px;
+
+  filter: brightness(0.95);
+
+  transition: 0.3s;
+
+}
+
+.card:hover img {
+
+  filter: brightness(1.1);
+
+}
+
+/* ⭐ 2008 FINAL 전용 높이 증가 */
+
+.match-card img {
+
+  height: 380px;
+
+  object-position: center top;
+
+}
+
+/* ===== TABLE ===== */
+
+table {
+
+  width: 100%;
+
+  border-collapse: collapse;
+
+  margin-top: 25px;
+
+}
+
+th, td {
+
+  border-bottom: 1px solid #333;
+
+  padding: 14px;
+
+  text-align: left;
+
+}
+
+th {
+
+  color: #ff6b6b;
+
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+  h1 { font-size: 36px; }
+
+  h2 { font-size: 26px; }
+
+}
+</style>
+</head>
+<body>
+<!-- NAV -->
+<div class="navbar">
+<a href="index.html">Home</a>
+<a href="guitar.html">Guitar</a>
+<a href="football.html">Football</a>
+</div>
+<div class="container">
+<!-- INTRO -->
+<div class="section">
+<h1>⚽ Football</h1>
+<p>
+
+    Football is one of my most meaningful hobbies. It keeps me active, helps me
+
+    work as a team, and gives me motivation both physically and mentally.
+</p>
+</div>
+<!-- MY STORY -->
+<div class="section">
+<h2>🌟 How I Started Playing Football</h2>
+<p>
+
+    When I was in elementary school, I mainly enjoyed playing basketball.
+
+    However, in sixth grade, I tried football for the first time during a school
+
+    sports day. I found it much more fun than I expected, so I continued playing.
+</p>
+<p>
+
+    After entering middle school, especially in my first year, there were too
+
+    many people playing football, so I stopped for a while. In my third year of
+
+    middle school, I decided to start football seriously again. Now, I attend a
+
+    football academy with my friend and enjoy improving my skills through proper
+
+    training.
+</p>
+</div>
+<!-- MAN UNITED -->
+<div class="section">
+<h2>🔴 Manchester United</h2>
+<div class="card-grid">
+<div class="card">
+<img src="meball.jfif" alt="Playing football">
+<h3>My Football Life</h3>
+<p>Football helps me stay healthy and disciplined, and I enjoy every training session.</p>
+</div>
+<div class="card">
+<img src="manu.jfif" alt="Manchester United">
+<h3>My Favorite Team</h3>
+<p>
+
+        My favorite football team is Manchester United. I first became a fan
+
+        because of Park Ji-sung.
+</p>
+</div>
+<div class="card">
+<img src="Park-Ji-sung-001.avif" alt="Park Ji-sung">
+<h3>Why I Became a Fan</h3>
+<p>
+
+        Watching Park Ji-sung made me proud, and later Cristiano Ronaldo and
+
+        Sir Alex Ferguson made me fall in love with the club.
+</p>
+</div>
+<!-- ⭐ 높이 늘린 카드 -->
+<div class="card match-card">
+<img src="head.webp" alt="2008 Champions League Final">
+<h3>Favorite Match</h3>
+<p>
+
+        My favorite match is the 2008 UEFA Champions League final against Chelsea,
+
+        one of the most legendary games in football history.
+</p>
+</div>
+</div>
+</div>
+<!-- TABLE -->
+<div class="section">
+<h2>📊 Football Overview</h2>
+<table>
+<tr>
+<th>Category</th>
+<th>Details</th>
+</tr>
+<tr>
+<td>Started Playing</td>
+<td>Grade 6 (School Sports Day)</td>
+</tr>
+<tr>
+<td>Current Level</td>
+<td>Football Academy (with a friend)</td>
+</tr>
+<tr>
+<td>Favorite Team</td>
+<td>Manchester United</td>
+</tr>
+<tr>
+<td>Favorite Match</td>
+<td>2008 UCL Final vs Chelsea</td>
+</tr>
+</table>
+</div>
+</div>
+</body>
+</html>
+ 
